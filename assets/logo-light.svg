@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 108" width="540" height="108">
+  <g transform="translate(8, 10) scale(0.6875)">
+
+  <defs>
+    <linearGradient id="ht_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e160d"/>
+      <stop offset="100%" stop-color="#0d1117"/>
+    </linearGradient>
+    <linearGradient id="ht_cu" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#ht_bg)" stroke="#4a3319" stroke-width="2.5"/>
+  <!-- Main intake pipe -->
+  <rect x="20" y="56" width="26" height="16" rx="5" fill="url(#ht_cu)"/>
+  <circle cx="28" cy="64" r="3" fill="#0d1117"/>
+  <!-- Manifold vertical rail -->
+  <rect x="44" y="26" width="8" height="76" rx="4" fill="#D97706"/>
+  <!-- 5 branch lines -->
+  <g stroke-width="3.5" stroke-linecap="round">
+    <line x1="52" y1="30" x2="88" y2="30" stroke="#F59E0B"/>
+    <line x1="52" y1="47" x2="96" y2="47" stroke="#EA580C"/>
+    <line x1="52" y1="64" x2="100" y2="64" stroke="#06B6D4"/>
+    <line x1="52" y1="81" x2="96" y2="81" stroke="#14B8A6"/>
+    <line x1="52" y1="98" x2="88" y2="98" stroke="#8B5CF6"/>
+  </g>
+  <!-- 5 jewel-toned terminal nodes -->
+  <circle cx="92" cy="30" r="6" fill="#F59E0B"/>
+  <circle cx="99" cy="47" r="6" fill="#EA580C"/>
+  <circle cx="102" cy="64" r="6.5" fill="#06B6D4"/>
+  <circle cx="99" cy="81" r="6" fill="#14B8A6"/>
+  <circle cx="92" cy="98" r="6" fill="#8B5CF6"/>
+
+  </g>
+  <text x="114" y="54" fill="#0F172A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-0.03em">homebrew-tap</text>
+  <rect x="115" y="64" width="38" height="3" rx="1.5" fill="#D97706"/>
+  <text x="162" y="70" fill="#475569" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" letter-spacing="0.02em">verified sha256sums · macos &amp; linux</text>
+</svg>

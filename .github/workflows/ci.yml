@@ -1,0 +1,52 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    name: Verify formulas & release checksums
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check Ruby formula syntax
+        run: ruby -c Formula/*.rb
+      - name: Verify sha256 entries against GitHub Release SHA256SUMS
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, urllib.request
+
+          cache = {}
+          errors = []
+          for rb_path in sorted(pathlib.Path("Formula").glob("*.rb")):
+              name = rb_path.stem
+              text = rb_path.read_text()
+              m_ver = re.search(r'version\s+"([^"]+)"', text)
+              if not m_ver:
+                  errors.append(f"{rb_path}: missing version")
+                  continue
+              ver = m_ver.group(1)
+              shas = re.findall(r'sha256\s+"([0-9a-f]{64})"', text)
+              if not shas:
+                  errors.append(f"{rb_path}: no sha256 entries found")
+                  continue
+              key = (name, ver)
+              if key not in cache:
+                  url = f"https://github.com/Uhudsavasindankacanokcu2/{name}/releases/download/v{ver}/SHA256SUMS"
+                  with urllib.request.urlopen(url, timeout=20) as resp:
+                      cache[key] = resp.read().decode("utf-8")
+              sums = cache[key]
+              for sha in shas:
+                  if sha not in sums:
+                      errors.append(f"{rb_path}: sha256 {sha} not found in {name} v{ver} SHA256SUMS")
+              print(f"OK {name} {ver}: {len(shas)} sha256 entries verified against release SHA256SUMS")
+
+          if errors:
+              for e in errors:
+                  print("ERROR:", e)
+              raise SystemExit(1)
+          PY

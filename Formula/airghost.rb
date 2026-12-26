@@ -1,28 +1,28 @@
 class Airghost < Formula
   desc "Zero-root LAN, smart-home, and hidden camera privacy scanner"
   homepage "https://github.com/Uhudsavasindankacanokcu2/airghost"
-  version "1.2.1"
+  version "1.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/airghost/releases/download/v#{version}/airghost_#{version}_darwin_arm64.tar.gz"
-      sha256 "3b86db3c04eba317d81d1f969c66c6967842edd14316726f109148e48344125e"
+      sha256 "a62f40c15767a773f0eb7e234727d1d04aca002e9eff37651b0cc1ef1bdf7dac"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/airghost/releases/download/v#{version}/airghost_#{version}_darwin_amd64.tar.gz"
-      sha256 "cf86553ea2c23bd556bf07960856d761622e9ac373e03b2958feeefede961f2c"
+      sha256 "5bdb8f8d8a50e1125cae9d28c1b4b15c6631a74bcf4f424a5d99747226dcd9d1"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/airghost/releases/download/v#{version}/airghost_#{version}_linux_arm64.tar.gz"
-      sha256 "9166d569bfe3192c457dc03a9e9a3c7574aa7e60ba26030c349c1fc00e1f09d5"
+      sha256 "fc8029e3ec0d5a7c88b3d3e37b683daf3d129e1534514ace49b3e2436a7598bd"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/airghost/releases/download/v#{version}/airghost_#{version}_linux_amd64.tar.gz"
-      sha256 "fa6403be9857f4f70a3bd5d01d6837e11a96e3bffb0fb0c6b7f1c0e032b29de6"
+      sha256 "029752d87370a06e42b8f4f8734e0edbbe4457027bd22aab457a7f62cbd83002"
     end
   end
 

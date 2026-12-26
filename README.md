@@ -26,10 +26,10 @@ brew install Uhudsavasindankacanokcu2/tap/airghost
 
 | Formula | Version | Description |
 | --- | --- | --- |
-| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.0.0` | Evidence-first security verification & proof-of-fix MCP server (Go stdlib) |
-| [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.2.0` | Local secret, PII, and stdio/HTTP MCP firewall for AI coding agents (Go stdlib) |
-| [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.2.0` | Live egress monitor, telemetry snitch, and encrypted DoH/DoT DNS sinkhole (Go stdlib) |
-| [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.2.0` | Binary supply-chain diff and hardening verifier for ELF, Mach-O/Fat, PE (Rust stdlib) |
-| [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) | `1.2.0` | Zero-root LAN, Tuya IoT, UPnP IGD, and hidden camera scanner (Go stdlib) |
+| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.1.0` | Evidence-first security verification & proof-of-fix MCP server (Go stdlib) |
+| [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.2.1` | Local secret, PII, and stdio/HTTP MCP firewall for AI coding agents (Go stdlib) |
+| [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.2.1` | Live egress monitor, telemetry snitch, and encrypted DoH/DoT DNS sinkhole (Go stdlib) |
+| [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.3.0` | Binary supply-chain diff and hardening verifier for ELF, Mach-O/Fat, PE (Rust stdlib) |
+| [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) | `1.2.1` | Zero-root LAN, Tuya IoT, UPnP IGD, and hidden camera scanner (Go stdlib) |
 
 Every release formula is pinned to verified `SHA256SUMS` published by GitHub Actions.

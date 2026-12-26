@@ -1,28 +1,28 @@
 class Briefmap < Formula
   desc "Zero-dependency polyglot call-graph context slicer, stack-trace localizer, blast-radius analyzer, and MCP server"
   homepage "https://github.com/Uhudsavasindankacanokcu2/briefmap"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/briefmap/releases/download/v#{version}/briefmap_#{version}_darwin_arm64.tar.gz"
-      sha256 "d99adde9c6075b1a02926844532913dae3fa04cf5bf53f4854e763049bc65274"
+      sha256 "1162186e7ff97d981b2c876ebfbafc5628fd284ffe322558c711b1f1c6f184c9"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/briefmap/releases/download/v#{version}/briefmap_#{version}_darwin_amd64.tar.gz"
-      sha256 "e8d3761bf2e2fa7d586abff569a6d9495bfa851a1a6731d5532aa6514a0cfc38"
+      sha256 "3a8f062be77ee8dbff5713651b6a7c99a1da09da792e4381f85e4cf713d5b2fb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/briefmap/releases/download/v#{version}/briefmap_#{version}_linux_arm64.tar.gz"
-      sha256 "97265dbd537a0b8710efce92e288a32b7ca376a885b09d00a0dde3c9560d8f65"
+      sha256 "44cef66f5f3cf02993d76ff9e5f96d61075f38fd58cc33b0b21d4616a0ded8c7"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/briefmap/releases/download/v#{version}/briefmap_#{version}_linux_amd64.tar.gz"
-      sha256 "7de9be525f60c871d289f6a43e90ab25becfa4935f8c192d7b6b80f58aad2750"
+      sha256 "5bc540840aed8e14c4aaf09dd18f9a87da2ef2308463eb7df850e7175340ba50"
     end
   end
 

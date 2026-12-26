@@ -9,12 +9,13 @@ Official Homebrew tap for zero-dependency open-source security tools by [`Uhudsa
 
 ```sh
 brew tap Uhudsavasindankacanokcu2/tap
-brew install unleak unphone reproof airghost
+brew install unhack unleak unphone reproof airghost
 ```
 
 Or install any single formula directly:
 
 ```sh
+brew install Uhudsavasindankacanokcu2/tap/unhack
 brew install Uhudsavasindankacanokcu2/tap/unleak
 brew install Uhudsavasindankacanokcu2/tap/unphone
 brew install Uhudsavasindankacanokcu2/tap/reproof
@@ -25,6 +26,7 @@ brew install Uhudsavasindankacanokcu2/tap/airghost
 
 | Formula | Version | Description |
 | --- | --- | --- |
+| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.0.0` | Evidence-first security verification & proof-of-fix MCP server (Go stdlib) |
 | [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.2.0` | Local secret, PII, and stdio/HTTP MCP firewall for AI coding agents (Go stdlib) |
 | [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.2.0` | Live egress monitor, telemetry snitch, and encrypted DoH/DoT DNS sinkhole (Go stdlib) |
 | [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.2.0` | Binary supply-chain diff and hardening verifier for ELF, Mach-O/Fat, PE (Rust stdlib) |

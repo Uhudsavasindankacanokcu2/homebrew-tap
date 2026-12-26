@@ -30,11 +30,11 @@ brew install Uhudsavasindankacanokcu2/tap/airghost
 
 | Formula | Version | Runtime | Summary |
 | --- | --- | --- | --- |
-| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.2.0` | Go stdlib | Static/AST taint, dependency, and local HTTP verifier with Ed25519 receipts |
-| [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.4.0` | Rust stdlib | Binary supply-chain diff, hardening, and reproducibility verifier |
-| [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.3.0` | Go stdlib | Local secret, PII, and stdio/HTTP MCP firewall for coding agents |
-| [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.3.0` | Go stdlib | Outbound socket monitor, telemetry classifier, and DoH/DoT DNS sinkhole |
-| [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) | `1.3.0` | Go stdlib | Zero-root LAN discovery, Tuya/UPnP/RTSP auditor, and CSV/HTML inventory |
+| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.3.0` | Go stdlib | Inter-procedural Go AST taint, OSV lockfiles, and local HTTP verifier with Ed25519 receipts |
+| [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.5.0` | Rust stdlib | Binary supply-chain diff, DWARF producer, CycloneDX 1.5 SBOM, and repro verifier |
+| [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.4.0` | Go stdlib | Local secret, PII, and stdio/HTTP MCP firewall with scoped allowlists and git-history scan |
+| [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.4.0` | Go stdlib | Outbound socket monitor, CNAME-cloaking DNS sinkhole (DoH/DoT), and `.lsrules`/ruleset exporter |
+| [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) | `1.4.0` | Go stdlib | Zero-root LAN discovery, Matter/Thread/Tuya/UPnP/RTSP auditor, and SARIF/CSV/HTML exports |
 
 ## Verification
 

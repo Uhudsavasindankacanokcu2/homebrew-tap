@@ -4,7 +4,7 @@
   <img alt="homebrew-tap" src="assets/logo-light.svg" width="460">
 </picture>
 
-Official Homebrew tap for nine zero-dependency AI-agent and security CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). Every formula commit is checked in CI against each release's published `SHA256SUMS`.
+Homebrew tap for fourteen standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
 
 [![CI](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -15,12 +15,17 @@ Official Homebrew tap for nine zero-dependency AI-agent and security CLI tools p
 
 ```sh
 brew tap Uhudsavasindankacanokcu2/tap
-brew install briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
+brew install pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
 ```
 
 Or install a single formula directly:
 
 ```sh
+brew install Uhudsavasindankacanokcu2/tap/pdfsurgeon
+brew install Uhudsavasindankacanokcu2/tap/citeproof
+brew install Uhudsavasindankacanokcu2/tap/stepback
+brew install Uhudsavasindankacanokcu2/tap/lifesql
+brew install Uhudsavasindankacanokcu2/tap/unclause
 brew install Uhudsavasindankacanokcu2/tap/briefmap
 brew install Uhudsavasindankacanokcu2/tap/undrift
 brew install Uhudsavasindankacanokcu2/tap/unhack
@@ -36,15 +41,20 @@ brew install Uhudsavasindankacanokcu2/tap/unpipe
 
 | Formula | Version | Runtime | Summary |
 | --- | --- | --- | --- |
-| [`briefmap`](https://github.com/Uhudsavasindankacanokcu2/briefmap) | `1.1.0` | Go stdlib | Polyglot call-graph context slicer, stack-trace localizer, blast-radius analyzer, and stdio MCP server |
-| [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) | `1.1.0` | Rust stdlib | Cross-artifact doc/skill/manifest truth verifier and AI agent-claim gate with SARIF 2.1.0 and stdio MCP |
-| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.4.0` | Go stdlib | Inter-procedural Go AST taint, 10-lockfile OSV, and local HTTP verifier with Ed25519 receipts |
-| [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.6.0` | Rust stdlib | Binary supply-chain diff, DWARF/debuglink/PE-repro, CycloneDX 1.5 SBOM, and repro verifier |
-| [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.5.0` | Go stdlib | Local secret, PII, and stdio/HTTP MCP firewall with scoped allowlists, history scan, and SHA-256 baseline |
-| [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.5.0` | Go stdlib | Outbound socket monitor, CNAME-cloaking DoH/DoT DNS sinkhole, and `.lsrules`/RPZ/ruleset exporter |
-| [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) | `1.5.0` | Go stdlib | Zero-root dual-stack IPv4/IPv6 LAN scanner, Matter/Thread/Tuya/UPnP/RTSP auditor, and SARIF/CSV/HTML exports |
-| [`unskill`](https://github.com/Uhudsavasindankacanokcu2/unskill) | `1.1.0` | Go stdlib | Pre-install security scanner, Unicode prompt-injection detector, and Ed25519 lockfile verifier for AI skills & IDE hooks |
-| [`unpipe`](https://github.com/Uhudsavasindankacanokcu2/unpipe) | `1.1.0` | Go stdlib | GitHub Actions exploit-chain auditor, least-privilege `permissions:` generator, and surgical commit-SHA pinner |
+| [`pdfsurgeon`](https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon) | `1.1.0` | Rust stdlib | Inspect PDF revision history, strip hidden text/EXIF/JS, fill AcroForms, diff revisions, and scrub glyph streams |
+| [`citeproof`](https://github.com/Uhudsavasindankacanokcu2/citeproof) | `1.1.0` | Go stdlib | Check BibTeX, LaTeX, Markdown, Typst, and DOCX citations against Crossref, arXiv, PubMed, DBLP, CourtListener, RFCs, and OSV |
+| [`stepback`](https://github.com/Uhudsavasindankacanokcu2/stepback) | `1.1.0` | Rust stdlib | APFS `clonefile` and Linux `FICLONE` workspace + SQLite snapshots, live WAL row deltas, command rollback, and CoW forks |
+| [`lifesql`](https://github.com/Uhudsavasindankacanokcu2/lifesql) | `1.1.0` | Rust stdlib | Import mbox, chats, Apple Health, bank CSV/OFX, and browser DBs into a standalone SQLite3 file with BM25, SQL, and Almanac |
+| [`unclause`](https://github.com/Uhudsavasindankacanokcu2/unclause) | `1.0.0` | Rust stdlib | Offline contract, Terms-of-Service, and itemized medical/vendor CSV invoice auditor with 36 clause rules and NCCI bill checks |
+| [`briefmap`](https://github.com/Uhudsavasindankacanokcu2/briefmap) | `1.1.0` | Go stdlib | Call-graph context slices, stack-trace localization, and reverse-caller impact checks |
+| [`undrift`](https://github.com/Uhudsavasindankacanokcu2/undrift) | `1.1.0` | Rust stdlib | Catch stale file paths, broken line references, removed CLI flags, and env drift between docs and code |
+| [`unhack`](https://github.com/Uhudsavasindankacanokcu2/unhack) | `1.4.0` | Go stdlib | Security regression checks, Go AST taint analysis, OSV lockfile checks, and Ed25519 receipts |
+| [`reproof`](https://github.com/Uhudsavasindankacanokcu2/reproof) | `1.6.0` | Rust stdlib | Compare ELF, Mach-O, and PE release binaries for symbol, ABI, signature, RWX, and entropy regressions |
+| [`unleak`](https://github.com/Uhudsavasindankacanokcu2/unleak) | `1.5.0` | Go stdlib | Local secret, PII, and stdio/HTTP MCP egress filter with pre-commit hooks |
+| [`unphone`](https://github.com/Uhudsavasindankacanokcu2/unphone) | `1.5.0` | Go stdlib | CLI egress monitor, outbound telemetry inspector, and DoH/DoT sinkhole rule generator |
+| [`airghost`](https://github.com/Uhudsavasindankacanokcu2/airghost) | `1.5.0` | Go stdlib | Passive LAN, UPnP IGD, Tuya UDP beacon, and unauthenticated RTSP scanner |
+| [`unskill`](https://github.com/Uhudsavasindankacanokcu2/unskill) | `1.1.0` | Go stdlib | Scan agent skills, MCP configs, DevContainers, and workspace hooks for prompt smuggling and shell execution |
+| [`unpipe`](https://github.com/Uhudsavasindankacanokcu2/unpipe) | `1.1.0` | Go stdlib | Audit GitHub Actions and GitLab CI workflows for script injection, over-broad permissions, and unpinned tags |
 
 ## Verification
 

@@ -1,28 +1,28 @@
 class Unlayer < Formula
   desc "Offline OCI/Docker layer X-Ray, deleted-secret hunter, and Dockerfile slimmer"
   homepage "https://github.com/Uhudsavasindankacanokcu2/unlayer"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/unlayer/releases/download/v#{version}/unlayer_#{version}_darwin_arm64.tar.gz"
-      sha256 "8d68e9e89ba407f08d46f42f71dddfa27b9c57a75dc2ffa3c474e6b6cb3bc9d8"
+      sha256 "6d9f13ad93f284e68c8fbca18463a0a77a0a633d771380e4849f64a31e761338"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/unlayer/releases/download/v#{version}/unlayer_#{version}_darwin_amd64.tar.gz"
-      sha256 "6cf0b1a632367bacf1473413c4f8eb8e2dd42ebc09b5b75f711e0ee48667aa57"
+      sha256 "ab0bee15cbb666b218c4ea7fba3bf370ccc3a9303fda515a1d42b56d9856dbe2"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/unlayer/releases/download/v#{version}/unlayer_#{version}_linux_arm64.tar.gz"
-      sha256 "ffa94315c7888db24c6b829c90ac4767ab7dd12673f88d16185b51bbe06b53f5"
+      sha256 "7b236110957a3f3a38c27631cb1e1f28a7aaee9325850a3da7bb1b49b1ce0472"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/unlayer/releases/download/v#{version}/unlayer_#{version}_linux_amd64.tar.gz"
-      sha256 "f29b3c61e263d47d902a3ef244fe116288aaa20ed15318746d8c20338b4d5abe"
+      sha256 "a5233c2289224e0c696406fd4892ae877356dc31ebbebfc81b7c1cc3598793bc"
     end
   end
 
@@ -31,6 +31,6 @@ class Unlayer < Formula
   end
 
   test do
-    assert_match "22/22", shell_output("#{bin}/unlayer selftest")
+    assert_match "26/26", shell_output("#{bin}/unlayer selftest")
   end
 end

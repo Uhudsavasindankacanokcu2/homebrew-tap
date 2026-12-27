@@ -1,23 +1,23 @@
 class Pdfsurgeon < Formula
   desc "Inspect PDF revision history, strip hidden text/EXIF/JS, fill AcroForms, diff revisions, and scrub glyph streams"
   homepage "https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon/releases/download/v#{version}/pdfsurgeon_#{version}_darwin_arm64.tar.gz"
-      sha256 "56865695db04d653a9fa4b55934e747aaf1583f87643190851de73d4244942df"
+      sha256 "e5f9737127c6fb8894b0b2a5ef0d49cc7e0c61cef0ccbe01ed32408441743b86"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon/releases/download/v#{version}/pdfsurgeon_#{version}_darwin_amd64.tar.gz"
-      sha256 "6db83259445a4e3a31e1dddb889d7c173971ab8640be4575f02c8a56459389c9"
+      sha256 "e9fb45d04e1d616a0636d2f06c9d03fb52808208d1fa3dd4f7054c3dfafc6ae4"
     end
   end
 
   on_linux do
     url "https://github.com/Uhudsavasindankacanokcu2/pdfsurgeon/releases/download/v#{version}/pdfsurgeon_#{version}_linux_amd64.tar.gz"
-    sha256 "e0221ceda5e2aa4d732775668c706b739e19840db3b5aabd3d863508dde5187a"
+    sha256 "79a808aa222dc28ffdbf3611f125bee35378858d87c3dcf2459900f577e5fead"
   end
 
   def install

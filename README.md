@@ -4,7 +4,7 @@
   <img alt="homebrew-tap" src="assets/logo-light.svg" width="460">
 </picture>
 
-Homebrew tap for eighteen standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
+Homebrew tap for twenty standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
 
 [![CI](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -15,12 +15,14 @@ Homebrew tap for eighteen standalone Rust and Go CLI tools published from [`Uhud
 
 ```sh
 brew tap Uhudsavasindankacanokcu2/tap
-brew install zerolock unlayer faultline unburn pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
+brew install counterex unclash zerolock unlayer faultline unburn pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
 ```
 
 Or install a single formula directly:
 
 ```sh
+brew install Uhudsavasindankacanokcu2/tap/counterex
+brew install Uhudsavasindankacanokcu2/tap/unclash
 brew install Uhudsavasindankacanokcu2/tap/zerolock
 brew install Uhudsavasindankacanokcu2/tap/unlayer
 brew install Uhudsavasindankacanokcu2/tap/faultline
@@ -45,6 +47,8 @@ brew install Uhudsavasindankacanokcu2/tap/unpipe
 
 | Formula | Version | Runtime | Summary |
 | --- | --- | --- | --- |
+| [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | `1.0.0` | Rust stdlib | Finite-state model checker, clean-room CDCL SAT bitvector overflow prover (`u8..u64`), Tarjan SCC livelock detector, and AB-BA lock-cycle scanner |
+| [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | `1.0.0` | Go stdlib | Structural 3-way Git merge driver, cross-file semantic build-poison detector, N-way branch collision matrix, and atomic worktree footprint leases |
 | [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | `1.0.0` | Rust stdlib | Offline zero-downtime SQL migration lock simulator, table-rewrite detector, and expand-contract SQL rewriter for Postgres, MySQL, and SQLite |
 | [`unlayer`](https://github.com/Uhudsavasindankacanokcu2/unlayer) | `1.0.0` | Go stdlib | Offline OCI/Docker image layer X-Ray, OverlayFS whiteout & deleted-secret hunter, Dockerfile/Compose auditor, and multi-stage slimmer |
 | [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) | `1.1.0` | Rust stdlib | Drain-tree log template miner, pass-vs-fail structural log differ, systemd journal & OTLP/HAR waterfall analyzer, and first-domino crash localizer |

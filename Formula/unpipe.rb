@@ -1,28 +1,28 @@
 class Unpipe < Formula
-  desc "Zero-dependency GitHub Actions supply-chain auditor and commit-SHA pinner"
+  desc "Zero-dependency GitHub Actions, GitLab CI, and Azure Pipelines supply-chain auditor and commit-SHA pinner"
   homepage "https://github.com/Uhudsavasindankacanokcu2/unpipe"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/unpipe/releases/download/v#{version}/unpipe_#{version}_darwin_arm64.tar.gz"
-      sha256 "ace0e4188bb8b5fcba8a1e55fb4bfb5c0fb0c6728d61917934370add673b6445"
+      sha256 "13c2f9bcadee0f014fd85dfa36151a9d318bf7e4d4e7bc798f3f02f3dc8b2e45"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/unpipe/releases/download/v#{version}/unpipe_#{version}_darwin_amd64.tar.gz"
-      sha256 "76409827de2baa50943625ef991b2a2d060c9074b4bf9ebac69e914893afdfa0"
+      sha256 "67aee1bffae61bbdc424f7c9509bcd3309095da4c70fb02124f66d1a0132675a"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/unpipe/releases/download/v#{version}/unpipe_#{version}_linux_arm64.tar.gz"
-      sha256 "d6113d82f7020ac4a52de5176b3e4d2b1563da3ece0e946fd80dd00242f25c64"
+      sha256 "b596ee9b0a22078122cd275bce89f7f682c130ef419bae300eb40983ab425ca3"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/unpipe/releases/download/v#{version}/unpipe_#{version}_linux_amd64.tar.gz"
-      sha256 "54eec5ca91af2ae2562c6e4b67f3e6994c2f41a5c9fe9e776e1911ceeecad6fb"
+      sha256 "c55253a268909b017ba463c225f9bd4eee045487bbb792ce2f9e88c9f83e4d19"
     end
   end
 

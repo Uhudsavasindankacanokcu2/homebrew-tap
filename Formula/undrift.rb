@@ -1,24 +1,24 @@
 class Undrift < Formula
   desc "Zero-dependency Rust cross-artifact truth verifier for docs, AI agent skills, manifests, and agent completion claims"
   homepage "https://github.com/Uhudsavasindankacanokcu2/undrift"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/undrift/releases/download/v#{version}/undrift_#{version}_darwin_arm64.tar.gz"
-      sha256 "f1384153e7e9b4c8fe6ad04b8209e8a58434b07eb27b4e51c154cbd9bfefa094"
+      sha256 "bfd7f9270780efdea96683ab3d3d340492714a8ed8316ba679f418c9f2ab8510"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/undrift/releases/download/v#{version}/undrift_#{version}_darwin_amd64.tar.gz"
-      sha256 "1521ce8e11930d3705f4f7b9db1e763c07c45ba4824e20212773765792f26851"
+      sha256 "98c79b284fd9c01cffd15a0d2f0e85844494787b04f49aaa450f00f396d3542b"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/undrift/releases/download/v#{version}/undrift_#{version}_linux_amd64.tar.gz"
-      sha256 "abca069a771122eb8f9042710519d78b0e6ca6a84cab515a5cebab963bc511e6"
+      sha256 "dc73f936a84ce36febdf4709d14dca3a9435e7775a3764300a874eb0b941d6c3"
     end
   end
 

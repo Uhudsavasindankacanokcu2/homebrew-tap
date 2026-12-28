@@ -50,8 +50,8 @@ brew install Uhudsavasindankacanokcu2/tap/unpipe
 
 | Formula | Version | Runtime | Summary |
 | --- | --- | --- | --- |
-| [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | `1.0.0` | Rust stdlib / WASM | Headless audio DSP, modular synth (PolyBLEP/FM/Karplus-Strong), 4096-pt FFT/STFT spectrogram, ITU-R BS.1770 LUFS mastering contracts, WAV/MIDI/PNG, and playable WebAssembly Studio |
-| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | `1.1.0` | Rust stdlib / WASM | Headless SPICE simulator (`.op`/`.tran`/`.ac` + `.subckt`), 2L/4L A* PCB router with copper planes, IPC-2221 thermal DRC, studio PNG, KiCad 8, RS-274X Gerber ZIP, and Touchstone `.s2p` |
+| [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | `2.0.0` | Rust stdlib / WASM | Headless audio DSP, SMF `.mid` importer, 4x BS.1770-4 true-peak LUFS, FFT convolution reverb, bilinear STFT studio PNG, WAV/MIDI, and playable WebAssembly Studio |
+| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | `2.0.0` | Rust stdlib / WASM | Headless SPICE simulator (`.op`/`.tran`/`.ac` + Zener/NPN BJT + `.subckt`), 45-deg mitered 2L/4L PCB router, IPC-2221/IPC-2141 `Z0` DRC, studio PNG, KiCad 8 (`.kicad_pcb`/`.kicad_sch`), RS-274X Gerber ZIP, and `.s2p` |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | `1.0.0` | Rust stdlib | Anti-reward-hacking diff auditor (8 `CHEAT-*` classes), atomic Red-to-Green baseline test-revert prover, diff-scoped micro-mutation tester, and `<10 ms` Stop hook |
 | [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | `1.2.0` | Rust stdlib / WASM | Finite-state model checker with TLA+/Alloy importer & symmetry reduction, CDCL SAT bitvector overflow prover (`u8..u64`), AB-BA lock scanner, and live WebAssembly Studio |
 | [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | `1.1.0` | Go stdlib | Structural 3-way Git merge driver (incl. anchor-preserving YAML & `--seed-rerere`), cross-file semantic build-poison detector, N-way matrix, and atomic worktree leases |

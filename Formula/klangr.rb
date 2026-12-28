@@ -1,28 +1,28 @@
 class Klangr < Formula
-  desc "Headless audio DSP, modular synth, FFT spectrogram, and ITU-R BS.1770 LUFS mastering engine"
+  desc "Headless audio DSP, modular synth, bilinear STFT spectrogram, FFT convolution reverb, and ITU-R BS.1770-4 4x true-peak LUFS engine"
   homepage "https://github.com/Uhudsavasindankacanokcu2/klangr"
-  version "1.0.0"
+  version "2.0.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/klangr/releases/download/v#{version}/klangr-darwin-aarch64.tar.gz"
-      sha256 "977bb9a3551477386b5b4354971f80137e6c1f9f354d3dafa6192c24415865e4"
+      sha256 "6496107267ba9611419315be1abab5a6bd649cd4f360552b0622a34f94f0f67d"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/klangr/releases/download/v#{version}/klangr-darwin-x86_64.tar.gz"
-      sha256 "277a23a43271f45aeb366dbb11be7f0534a03c7413fd086a9140109c03604585"
+      sha256 "b11c02e9e95bdd900a9f6964c2c94b65ffb65425a756be0a9eade40944a72f2d"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/klangr/releases/download/v#{version}/klangr-linux-aarch64.tar.gz"
-      sha256 "fe5ad5df4487b49ff3c670817bb5b6a49dbb108ea61ad5e120f8ff9fac0fe358"
+      sha256 "5634c3d098208277780ecd4082e992848cb654482b2a434a9d893f6fac011638"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/klangr/releases/download/v#{version}/klangr-linux-x86_64.tar.gz"
-      sha256 "12528deb36e7ec2bfad1f7b7b98e8c5402a22b8fd4c16fcec8a1e304452bd56e"
+      sha256 "eb53b5ca13fd66b0eafb361a2899c61149214ff6962142e757e691df3772bea3"
     end
   end
 
@@ -31,6 +31,6 @@ class Klangr < Formula
   end
 
   test do
-    assert_match "28/28", shell_output("#{bin}/klangr selftest")
+    assert_match "32/32", shell_output("#{bin}/klangr selftest")
   end
 end

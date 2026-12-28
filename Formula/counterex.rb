@@ -1,28 +1,28 @@
 class Counterex < Formula
   desc "Finite-state model checker and CDCL bitvector overflow prover in Rust"
   homepage "https://github.com/Uhudsavasindankacanokcu2/counterex"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/counterex/releases/download/v#{version}/counterex-darwin-arm64.tar.gz"
-      sha256 "3737888e638c6e860dcaf6bc5f6ef7f0a369ded839257da19945c5a8a0f16cd1"
+      sha256 "3e29dcf499f42a9c36d245f312e2d7eff47abdf7bb87c43222c514afc01e5345"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/counterex/releases/download/v#{version}/counterex-darwin-amd64.tar.gz"
-      sha256 "4ad45edab0b4c9f645b45d79db61c9f9f86e42d3d84202590e122fbe5380f93c"
+      sha256 "a468d8ba3bc691526191a6ec92955ebd177a4b6dfd9da9296bbd0cba4bb6d9f7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/counterex/releases/download/v#{version}/counterex-linux-arm64.tar.gz"
-      sha256 "5949712c725b45862e56b52a273e4564bff711bd9b055aebddeb7fb3f60354fc"
+      sha256 "cabe5e3e275e83e6eb3d4ef02b6caebfb3a448c417f75164c2e3cac0125d4420"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/counterex/releases/download/v#{version}/counterex-linux-amd64.tar.gz"
-      sha256 "a6c0041e7b96726855a36b1ec622f693f7c3969154602ec0c0eee7484d521650"
+      sha256 "75ec7f5f085b6fd2e08d25635ee2bc6fc22130b0fb6397931a133ca7ab2126af"
     end
   end
 

@@ -1,28 +1,28 @@
 class Kirca < Formula
   desc "Headless SPICE circuit simulator, 2-layer PCB auto-router, IPC-2221 thermal DRC, and Gerber/KiCad 8 engine"
   homepage "https://github.com/Uhudsavasindankacanokcu2/kirca"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/kirca/releases/download/v#{version}/kirca-darwin-aarch64.tar.gz"
-      sha256 "170a6307aae89b05b159794508c9e126732faa1e121a1146d3648f5e76dfcafd"
+      sha256 "4e33ade05e0a69db382b72a7dc1d31fdc3780d9f57f49631fc7950b714777f87"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/kirca/releases/download/v#{version}/kirca-darwin-x86_64.tar.gz"
-      sha256 "3f32f0b61a2a6cb9f311334f9afbb1d29e0a4f453510a69cfd7c939da002d992"
+      sha256 "1278404cc49b2fac3a71d96140aab4d32be3d5291c216c91aac0c557ef47d458"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/kirca/releases/download/v#{version}/kirca-linux-aarch64.tar.gz"
-      sha256 "561eeac05ee1197d7e5bb21cfa22499772cdba8190be7af6c71327d3ff52bc60"
+      sha256 "11e45fe4bf54f0b56325df88d31c954564d79475537183427cf9fef49f1aaaa7"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/kirca/releases/download/v#{version}/kirca-linux-x86_64.tar.gz"
-      sha256 "2ab3d8805b37b8055a40bb479f35396785c695b4862876caecab13c4340b58c4"
+      sha256 "34aeef57666c18a128b361717c8a2db905c8a7a10a2df2488240abf09f671e03"
     end
   end
 
@@ -31,6 +31,6 @@ class Kirca < Formula
   end
 
   test do
-    assert_match "28/28", shell_output("#{bin}/kirca selftest")
+    assert_match "32/32", shell_output("#{bin}/kirca selftest")
   end
 end

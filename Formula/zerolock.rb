@@ -1,28 +1,28 @@
 class Zerolock < Formula
   desc "Offline SQL migration lock simulator and expand-contract rewriter in Rust"
   homepage "https://github.com/Uhudsavasindankacanokcu2/zerolock"
-  version "1.1.0"
+  version "1.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/zerolock/releases/download/v#{version}/zerolock-darwin-arm64.tar.gz"
-      sha256 "3e11a7e7b83069fb1db724c2a3be0856ac352810394eb9575049a85b411009ff"
+      sha256 "73f559f06773a6a1eb817727a9c8d8a808be12050c07066c01019ccb7fd79bb8"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/zerolock/releases/download/v#{version}/zerolock-darwin-amd64.tar.gz"
-      sha256 "0781cb8663dee765090ef76bbe6b2fc26be0c8275456ac6958ff28c7e245e5f8"
+      sha256 "79907d7b9afd5dcd052fe98bcf048f84a8236095768904810ff337729411fefe"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Uhudsavasindankacanokcu2/zerolock/releases/download/v#{version}/zerolock-linux-arm64.tar.gz"
-      sha256 "96b0224734cb48f432ad4ac697c1917d542d94d4b7236455be1ace91c329815b"
+      sha256 "36886ebb211f8e831093eae47444541df9b386ec9dd25a890bb35c835439264e"
     end
     on_intel do
       url "https://github.com/Uhudsavasindankacanokcu2/zerolock/releases/download/v#{version}/zerolock-linux-amd64.tar.gz"
-      sha256 "9d1b4f21d2044dfa9524609e13a728f1abb0b2bd036aa695440abc0d73e2a5d1"
+      sha256 "de5fa3128947ff37eef9c57399d5b59e4ac71c93d301ba1bbd476cd6a32bf5f6"
     end
   end
 

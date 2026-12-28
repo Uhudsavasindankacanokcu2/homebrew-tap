@@ -4,7 +4,7 @@
   <img alt="homebrew-tap" src="assets/logo-light.svg" width="460">
 </picture>
 
-Homebrew tap for twenty-two standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
+Homebrew tap for twenty-three standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
 
 [![CI](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -15,12 +15,13 @@ Homebrew tap for twenty-two standalone Rust and Go CLI tools published from [`Uh
 
 ```sh
 brew tap Uhudsavasindankacanokcu2/tap
-brew install kirca uncheat counterex unclash zerolock unlayer faultline unburn pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
+brew install klangr kirca uncheat counterex unclash zerolock unlayer faultline unburn pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
 ```
 
 Or install a single formula directly:
 
 ```sh
+brew install Uhudsavasindankacanokcu2/tap/klangr
 brew install Uhudsavasindankacanokcu2/tap/kirca
 brew install Uhudsavasindankacanokcu2/tap/uncheat
 brew install Uhudsavasindankacanokcu2/tap/counterex
@@ -49,11 +50,12 @@ brew install Uhudsavasindankacanokcu2/tap/unpipe
 
 | Formula | Version | Runtime | Summary |
 | --- | --- | --- | --- |
-| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | `1.0.0` | Rust stdlib / WASM | Headless SPICE circuit simulator (`.op`/`.tran`/`.ac`), 2-layer A* PCB auto-router, IPC-2221 thermal DRC, zero-GPU studio PNG renderer, KiCad 8 `.kicad_pcb`, and RS-274X Gerber + BOM/CPL ZIP exporter |
+| [`klangr`](https://github.com/Uhudsavasindankacanokcu2/klangr) | `1.0.0` | Rust stdlib / WASM | Headless audio DSP, modular synth (PolyBLEP/FM/Karplus-Strong), 4096-pt FFT/STFT spectrogram, ITU-R BS.1770 LUFS mastering contracts, WAV/MIDI/PNG, and playable WebAssembly Studio |
+| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | `1.1.0` | Rust stdlib / WASM | Headless SPICE simulator (`.op`/`.tran`/`.ac` + `.subckt`), 2L/4L A* PCB router with copper planes, IPC-2221 thermal DRC, studio PNG, KiCad 8, RS-274X Gerber ZIP, and Touchstone `.s2p` |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | `1.0.0` | Rust stdlib | Anti-reward-hacking diff auditor (8 `CHEAT-*` classes), atomic Red-to-Green baseline test-revert prover, diff-scoped micro-mutation tester, and `<10 ms` Stop hook |
-| [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | `1.1.0` | Rust stdlib | Finite-state model checker with TLA+/Alloy importer & actor-pool symmetry reduction, CDCL SAT bitvector overflow prover (`u8..u64`), Tarjan SCC livelock detector, and AB-BA lock scanner |
+| [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | `1.2.0` | Rust stdlib / WASM | Finite-state model checker with TLA+/Alloy importer & symmetry reduction, CDCL SAT bitvector overflow prover (`u8..u64`), AB-BA lock scanner, and live WebAssembly Studio |
 | [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | `1.1.0` | Go stdlib | Structural 3-way Git merge driver (incl. anchor-preserving YAML & `--seed-rerere`), cross-file semantic build-poison detector, N-way matrix, and atomic worktree leases |
-| [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | `1.1.0` | Rust stdlib | Offline zero-downtime SQL migration lock simulator with Prisma/Drizzle/Alembic schema loaders, table-rewrite detector, and expand-contract SQL rewriter with `--preflight` checks |
+| [`zerolock`](https://github.com/Uhudsavasindankacanokcu2/zerolock) | `1.2.0` | Rust stdlib / WASM | Offline zero-downtime SQL migration lock simulator with Prisma/Drizzle/Alembic schema loaders, expand-contract SQL rewriter (`--preflight`), and live WebAssembly Studio |
 | [`unlayer`](https://github.com/Uhudsavasindankacanokcu2/unlayer) | `1.1.0` | Go stdlib | Offline OCI/Docker layer X-Ray, remote OCI v2 manifest inspector, OverlayFS whiteout & deleted-secret hunter, Dockerfile/Compose/Kubernetes PodSpec auditor, and slimmer |
 | [`faultline`](https://github.com/Uhudsavasindankacanokcu2/faultline) | `1.1.0` | Rust stdlib | Drain-tree log template miner, pass-vs-fail structural log differ, systemd journal & OTLP/HAR waterfall analyzer, and first-domino crash localizer |
 | [`unburn`](https://github.com/Uhudsavasindankacanokcu2/unburn) | `1.1.0` | Go stdlib | Offline AI agent token FinOps ledger, O(N^2) turn-tax autopsy, OTLP GenAI span importer, prompt-cache bust detector, and MCP schema profiler |

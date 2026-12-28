@@ -4,7 +4,7 @@
   <img alt="homebrew-tap" src="assets/logo-light.svg" width="460">
 </picture>
 
-Homebrew tap for twenty-one standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
+Homebrew tap for twenty-two standalone Rust and Go CLI tools published from [`Uhudsavasindankacanokcu2`](https://github.com/Uhudsavasindankacanokcu2). CI checks Ruby syntax across `Formula/*.rb` and verifies every `sha256` against the matching GitHub Release `SHA256SUMS`.
 
 [![CI](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml/badge.svg)](https://github.com/Uhudsavasindankacanokcu2/homebrew-tap/actions/workflows/ci.yml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
@@ -15,12 +15,13 @@ Homebrew tap for twenty-one standalone Rust and Go CLI tools published from [`Uh
 
 ```sh
 brew tap Uhudsavasindankacanokcu2/tap
-brew install uncheat counterex unclash zerolock unlayer faultline unburn pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
+brew install kirca uncheat counterex unclash zerolock unlayer faultline unburn pdfsurgeon citeproof stepback lifesql unclause briefmap undrift unhack reproof unleak unphone airghost unskill unpipe
 ```
 
 Or install a single formula directly:
 
 ```sh
+brew install Uhudsavasindankacanokcu2/tap/kirca
 brew install Uhudsavasindankacanokcu2/tap/uncheat
 brew install Uhudsavasindankacanokcu2/tap/counterex
 brew install Uhudsavasindankacanokcu2/tap/unclash
@@ -48,6 +49,7 @@ brew install Uhudsavasindankacanokcu2/tap/unpipe
 
 | Formula | Version | Runtime | Summary |
 | --- | --- | --- | --- |
+| [`kirca`](https://github.com/Uhudsavasindankacanokcu2/kirca) | `1.0.0` | Rust stdlib / WASM | Headless SPICE circuit simulator (`.op`/`.tran`/`.ac`), 2-layer A* PCB auto-router, IPC-2221 thermal DRC, zero-GPU studio PNG renderer, KiCad 8 `.kicad_pcb`, and RS-274X Gerber + BOM/CPL ZIP exporter |
 | [`uncheat`](https://github.com/Uhudsavasindankacanokcu2/uncheat) | `1.0.0` | Rust stdlib | Anti-reward-hacking diff auditor (8 `CHEAT-*` classes), atomic Red-to-Green baseline test-revert prover, diff-scoped micro-mutation tester, and `<10 ms` Stop hook |
 | [`counterex`](https://github.com/Uhudsavasindankacanokcu2/counterex) | `1.1.0` | Rust stdlib | Finite-state model checker with TLA+/Alloy importer & actor-pool symmetry reduction, CDCL SAT bitvector overflow prover (`u8..u64`), Tarjan SCC livelock detector, and AB-BA lock scanner |
 | [`unclash`](https://github.com/Uhudsavasindankacanokcu2/unclash) | `1.1.0` | Go stdlib | Structural 3-way Git merge driver (incl. anchor-preserving YAML & `--seed-rerere`), cross-file semantic build-poison detector, N-way matrix, and atomic worktree leases |
